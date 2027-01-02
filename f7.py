@@ -1,0 +1,1 @@
+print("This is stash session's file7 in python ")
